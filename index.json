@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T09:41:19.413Z",
+  "generated": "2026-12-14T09:44:27.621Z",
   "source": "publish_feed_ci.mjs (GitHub Actions)",
   "counties": {
     "AL-Baldwin": {
@@ -52,7 +52,7 @@
         "total": 4,
         "geocoded": 4,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:42:00.000Z",
         "precision": {
           "city": 1,
@@ -132,6 +132,28 @@
           "e": 31.61931,
           "s": -86.19636,
           "n": -85.78914
+        }
+      }
+    },
+    "AL-Colbert": {
+      "slug": "AL-Colbert",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-02T18:49:45.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 1317,
+        "bbox": {
+          "w": 34.56623,
+          "e": 34.90669,
+          "s": -88.13999,
+          "n": -87.41589
         }
       }
     },
@@ -224,13 +246,13 @@
     "AL-Jefferson": {
       "slug": "AL-Jefferson",
       "news": {
-        "total": 14,
-        "geocoded": 14,
+        "total": 15,
+        "geocoded": 15,
         "last7": 0,
-        "last30": 6,
-        "newest": "2026-11-18T20:03:52.000Z",
+        "last30": 5,
+        "newest": "2026-12-03T18:09:21.000Z",
         "precision": {
-          "address": 12,
+          "address": 13,
           "city": 2
         }
       },
@@ -270,7 +292,7 @@
         "total": 4,
         "geocoded": 4,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 4
@@ -356,13 +378,13 @@
     "AL-Mobile": {
       "slug": "AL-Mobile",
       "news": {
-        "total": 5,
-        "geocoded": 5,
+        "total": 6,
+        "geocoded": 6,
         "last7": 0,
-        "last30": 0,
-        "newest": "2026-10-25T23:00:00.000Z",
+        "last30": 1,
+        "newest": "2026-12-06T11:55:00.000Z",
         "precision": {
-          "address": 4,
+          "address": 5,
           "city": 1
         }
       },
@@ -379,14 +401,14 @@
     "AL-Montgomery": {
       "slug": "AL-Montgomery",
       "news": {
-        "total": 5,
-        "geocoded": 5,
+        "total": 6,
+        "geocoded": 6,
         "last7": 0,
-        "last30": 0,
-        "newest": "2026-10-30T15:27:44.000Z",
+        "last30": 1,
+        "newest": "2026-12-01T20:57:33.000Z",
         "precision": {
-          "address": 4,
-          "city": 1
+          "city": 2,
+          "address": 4
         }
       },
       "outline": {
@@ -447,7 +469,7 @@
         "total": 3,
         "geocoded": 3,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-19T16:31:04.000Z",
         "precision": {
           "address": 3
@@ -491,7 +513,7 @@
         "total": 3,
         "geocoded": 3,
         "last7": 0,
-        "last30": 3,
+        "last30": 2,
         "newest": "2026-11-20T15:03:42.000Z",
         "precision": {
           "address": 1,
@@ -514,7 +536,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T18:26:52.000Z",
         "precision": {
           "address": 1
@@ -536,7 +558,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -566,6 +588,28 @@
       },
       "outline": {
         "points": 2223,
+        "bbox": {
+          "w": 180,
+          "e": -180,
+          "s": 90,
+          "n": -90
+        }
+      }
+    },
+    "AR-Washington": {
+      "slug": "AR-Washington",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T22:40:31.000Z",
+        "precision": {
+          "address": 1
+        }
+      },
+      "outline": {
+        "points": 383,
         "bbox": {
           "w": 180,
           "e": -180,
@@ -701,15 +745,15 @@
     "AZ-Maricopa": {
       "slug": "AZ-Maricopa",
       "news": {
-        "total": 24,
-        "geocoded": 24,
+        "total": 27,
+        "geocoded": 27,
         "last7": 0,
         "last30": 6,
-        "newest": "2026-11-25T18:20:05.000Z",
+        "newest": "2026-12-04T16:46:33.000Z",
         "precision": {
-          "address": 14,
-          "city": 9,
-          "intersection": 1
+          "intersection": 2,
+          "address": 15,
+          "city": 10
         }
       },
       "outline": {
@@ -728,7 +772,7 @@
         "total": 12,
         "geocoded": 12,
         "last7": 0,
-        "last30": 3,
+        "last30": 2,
         "newest": "2026-11-20T21:19:31.000Z",
         "precision": {
           "city": 4,
@@ -811,13 +855,13 @@
     "CA-Alameda": {
       "slug": "CA-Alameda",
       "news": {
-        "total": 13,
-        "geocoded": 13,
+        "total": 14,
+        "geocoded": 14,
         "last7": 0,
         "last30": 7,
-        "newest": "2026-11-26T13:30:17.000Z",
+        "newest": "2026-12-06T13:30:02.000Z",
         "precision": {
-          "address": 12,
+          "address": 13,
           "city": 1
         }
       },
@@ -856,13 +900,13 @@
     "CA-Contra-Costa": {
       "slug": "CA-Contra-Costa",
       "news": {
-        "total": 2,
-        "geocoded": 2,
+        "total": 3,
+        "geocoded": 3,
         "last7": 0,
-        "last30": 1,
-        "newest": "2026-11-22T14:15:00.000Z",
+        "last30": 2,
+        "newest": "2026-12-03T13:00:14.000Z",
         "precision": {
-          "address": 1,
+          "address": 2,
           "city": 1
         }
       },
@@ -882,7 +926,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:47:00.000Z",
         "precision": {
           "address": 1
@@ -904,7 +948,7 @@
         "total": 4,
         "geocoded": 4,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-20T23:40:19.000Z",
         "precision": {
           "city": 4
@@ -987,14 +1031,14 @@
     "CA-Los-Angeles": {
       "slug": "CA-Los-Angeles",
       "news": {
-        "total": 31,
-        "geocoded": 31,
+        "total": 34,
+        "geocoded": 34,
         "last7": 0,
-        "last30": 15,
-        "newest": "2026-11-29T14:15:00.000Z",
+        "last30": 16,
+        "newest": "2026-12-04T15:29:00.000Z",
         "precision": {
-          "address": 25,
-          "city": 6
+          "city": 8,
+          "address": 26
         }
       },
       "outline": {
@@ -1032,14 +1076,14 @@
     "CA-Orange": {
       "slug": "CA-Orange",
       "news": {
-        "total": 8,
-        "geocoded": 8,
+        "total": 7,
+        "geocoded": 7,
         "last7": 0,
-        "last30": 4,
-        "newest": "2026-11-25T19:02:31.000Z",
+        "last30": 2,
+        "newest": "2026-11-20T21:50:16.000Z",
         "precision": {
-          "city": 2,
-          "address": 6
+          "address": 6,
+          "city": 1
         }
       },
       "outline": {
@@ -1080,7 +1124,7 @@
         "total": 3,
         "geocoded": 3,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:01:06.000Z",
         "precision": {
           "address": 1,
@@ -1100,14 +1144,14 @@
     "CA-Sacramento": {
       "slug": "CA-Sacramento",
       "news": {
-        "total": 3,
-        "geocoded": 3,
+        "total": 4,
+        "geocoded": 4,
         "last7": 0,
         "last30": 2,
-        "newest": "2026-11-22T06:56:46.000Z",
+        "newest": "2026-12-04T12:30:37.000Z",
         "precision": {
-          "city": 2,
-          "address": 1
+          "address": 2,
+          "city": 2
         }
       },
       "outline": {
@@ -1126,7 +1170,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T21:10:07.000Z",
         "precision": {
           "address": 2
@@ -1167,13 +1211,13 @@
     "CA-San-Francisco": {
       "slug": "CA-San-Francisco",
       "news": {
-        "total": 15,
-        "geocoded": 15,
+        "total": 18,
+        "geocoded": 18,
         "last7": 0,
-        "last30": 8,
-        "newest": "2026-11-29T13:30:39.000Z",
+        "last30": 9,
+        "newest": "2026-12-04T22:38:11.000Z",
         "precision": {
-          "address": 11,
+          "address": 14,
           "city": 4
         }
       },
@@ -1212,14 +1256,14 @@
     "CA-Santa-Clara": {
       "slug": "CA-Santa-Clara",
       "news": {
-        "total": 7,
-        "geocoded": 7,
+        "total": 8,
+        "geocoded": 8,
         "last7": 0,
-        "last30": 1,
-        "newest": "2026-11-25T05:08:28.000Z",
+        "last30": 2,
+        "newest": "2026-12-05T16:18:33.000Z",
         "precision": {
-          "city": 4,
-          "address": 3
+          "address": 4,
+          "city": 4
         }
       },
       "outline": {
@@ -1302,7 +1346,7 @@
         "total": 3,
         "geocoded": 3,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:30:53.000Z",
         "precision": {
           "address": 1,
@@ -1325,7 +1369,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T16:00:35.000Z",
         "precision": {
           "city": 1
@@ -1366,12 +1410,13 @@
     "CO-Park": {
       "slug": "CO-Park",
       "news": {
-        "total": 2,
-        "geocoded": 2,
+        "total": 3,
+        "geocoded": 3,
         "last7": 0,
         "last30": 2,
-        "newest": "2026-11-20T15:03:42.000Z",
+        "newest": "2026-12-04T14:54:00.000Z",
         "precision": {
+          "city": 1,
           "address": 2
         }
       },
@@ -1391,7 +1436,7 @@
         "total": 3,
         "geocoded": 3,
         "last7": 0,
-        "last30": 3,
+        "last30": 1,
         "newest": "2026-11-25T14:56:00.000Z",
         "precision": {
           "address": 3
@@ -1429,6 +1474,28 @@
         }
       }
     },
+    "CT-Northeastern-Connecticut-Planning-Region": {
+      "slug": "CT-Northeastern-Connecticut-Planning-Region",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T14:55:26.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 186,
+        "bbox": {
+          "w": 41.5057,
+          "e": 42.03107,
+          "s": -72.2349,
+          "n": -71.78724
+        }
+      }
+    },
     "CT-Western-Connecticut-Planning-Region": {
       "slug": "CT-Western-Connecticut-Planning-Region",
       "news": {
@@ -1448,6 +1515,28 @@
           "e": 41.68333,
           "s": -73.72777,
           "n": -73.18327
+        }
+      }
+    },
+    "DC-District-of-Columbia": {
+      "slug": "DC-District-of-Columbia",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T22:40:31.000Z",
+        "precision": {
+          "address": 1
+        }
+      },
+      "outline": {
+        "points": 878,
+        "bbox": {
+          "w": 38.79164,
+          "e": 38.99585,
+          "s": -77.11975,
+          "n": -76.90939
         }
       }
     },
@@ -1498,14 +1587,14 @@
     "FL-Broward": {
       "slug": "FL-Broward",
       "news": {
-        "total": 38,
-        "geocoded": 38,
+        "total": 37,
+        "geocoded": 37,
         "last7": 0,
-        "last30": 8,
-        "newest": "2026-11-29T12:00:09.000Z",
+        "last30": 5,
+        "newest": "2026-12-04T17:03:29.000Z",
         "precision": {
-          "city": 10,
           "address": 25,
+          "city": 9,
           "intersection": 3
         }
       },
@@ -1544,13 +1633,13 @@
     "FL-Collier": {
       "slug": "FL-Collier",
       "news": {
-        "total": 41,
-        "geocoded": 41,
+        "total": 44,
+        "geocoded": 44,
         "last7": 0,
-        "last30": 11,
-        "newest": "2026-11-27T10:00:00.000Z",
+        "last30": 10,
+        "newest": "2026-12-05T10:30:00.000Z",
         "precision": {
-          "address": 38,
+          "address": 41,
           "city": 3
         }
       },
@@ -1570,12 +1659,12 @@
         "total": 80,
         "geocoded": 80,
         "last7": 0,
-        "last30": 25,
-        "newest": "2026-11-29T13:00:24.000Z",
+        "last30": 22,
+        "newest": "2026-12-06T16:58:57.000Z",
         "precision": {
-          "address": 74,
+          "address": 75,
           "city": 4,
-          "intersection": 2
+          "intersection": 1
         }
       },
       "outline": {
@@ -1591,13 +1680,13 @@
     "FL-Duval": {
       "slug": "FL-Duval",
       "news": {
-        "total": 59,
-        "geocoded": 59,
+        "total": 60,
+        "geocoded": 60,
         "last7": 0,
-        "last30": 9,
-        "newest": "2026-11-25T18:45:00.000Z",
+        "last30": 7,
+        "newest": "2026-11-30T21:37:00.000Z",
         "precision": {
-          "address": 52,
+          "address": 53,
           "city": 7
         }
       },
@@ -1617,7 +1706,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T19:12:32.000Z",
         "precision": {
           "address": 1
@@ -1675,17 +1764,39 @@
         }
       }
     },
+    "FL-Gulf": {
+      "slug": "FL-Gulf",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-05T00:57:31.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 932,
+        "bbox": {
+          "w": 29.66617,
+          "e": 30.20138,
+          "s": -85.41799,
+          "n": -85.01794
+        }
+      }
+    },
     "FL-Hillsborough": {
       "slug": "FL-Hillsborough",
       "news": {
-        "total": 60,
-        "geocoded": 60,
+        "total": 62,
+        "geocoded": 62,
         "last7": 0,
-        "last30": 11,
-        "newest": "2026-11-28T10:42:00.000Z",
+        "last30": 8,
+        "newest": "2026-12-04T15:20:02.000Z",
         "precision": {
-          "address": 57,
-          "city": 3
+          "city": 4,
+          "address": 58
         }
       },
       "outline": {
@@ -1745,13 +1856,13 @@
     "FL-Lee": {
       "slug": "FL-Lee",
       "news": {
-        "total": 42,
-        "geocoded": 42,
+        "total": 50,
+        "geocoded": 50,
         "last7": 0,
-        "last30": 11,
-        "newest": "2026-11-26T02:33:51.000Z",
+        "last30": 15,
+        "newest": "2026-12-04T23:05:17.000Z",
         "precision": {
-          "address": 42
+          "address": 50
         }
       },
       "outline": {
@@ -1770,7 +1881,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -1789,13 +1900,13 @@
     "FL-Manatee": {
       "slug": "FL-Manatee",
       "news": {
-        "total": 36,
-        "geocoded": 36,
+        "total": 38,
+        "geocoded": 38,
         "last7": 0,
-        "last30": 7,
-        "newest": "2026-11-28T10:42:00.000Z",
+        "last30": 8,
+        "newest": "2026-12-04T20:30:00.000Z",
         "precision": {
-          "address": 36
+          "address": 38
         }
       },
       "outline": {
@@ -1811,14 +1922,14 @@
     "FL-Marion": {
       "slug": "FL-Marion",
       "news": {
-        "total": 20,
-        "geocoded": 20,
+        "total": 21,
+        "geocoded": 21,
         "last7": 0,
-        "last30": 4,
-        "newest": "2026-11-29T13:55:00.000Z",
+        "last30": 5,
+        "newest": "2026-12-06T23:55:00.000Z",
         "precision": {
-          "address": 15,
-          "city": 5
+          "city": 6,
+          "address": 15
         }
       },
       "outline": {
@@ -1901,7 +2012,7 @@
         "total": 9,
         "geocoded": 9,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T21:10:07.000Z",
         "precision": {
           "address": 7,
@@ -1943,13 +2054,13 @@
     "FL-Palm-Beach": {
       "slug": "FL-Palm-Beach",
       "news": {
-        "total": 60,
-        "geocoded": 60,
+        "total": 62,
+        "geocoded": 62,
         "last7": 0,
-        "last30": 5,
-        "newest": "2026-11-28T13:00:01.000Z",
+        "last30": 7,
+        "newest": "2026-12-05T13:00:55.000Z",
         "precision": {
-          "address": 48,
+          "address": 50,
           "city": 12
         }
       },
@@ -1966,14 +2077,14 @@
     "FL-Pasco": {
       "slug": "FL-Pasco",
       "news": {
-        "total": 7,
-        "geocoded": 7,
+        "total": 8,
+        "geocoded": 8,
         "last7": 0,
-        "last30": 0,
-        "newest": "2026-11-02T14:01:09.000Z",
+        "last30": 1,
+        "newest": "2026-12-02T13:50:00.000Z",
         "precision": {
-          "city": 2,
-          "address": 5
+          "address": 6,
+          "city": 2
         }
       },
       "outline": {
@@ -1989,13 +2100,13 @@
     "FL-Pinellas": {
       "slug": "FL-Pinellas",
       "news": {
-        "total": 21,
-        "geocoded": 21,
+        "total": 22,
+        "geocoded": 22,
         "last7": 0,
         "last30": 5,
-        "newest": "2026-11-28T10:42:00.000Z",
+        "newest": "2026-12-04T15:01:48.000Z",
         "precision": {
-          "address": 19,
+          "address": 20,
           "city": 1,
           "intersection": 1
         }
@@ -2013,13 +2124,13 @@
     "FL-Polk": {
       "slug": "FL-Polk",
       "news": {
-        "total": 14,
-        "geocoded": 14,
+        "total": 15,
+        "geocoded": 15,
         "last7": 0,
         "last30": 3,
-        "newest": "2026-11-27T17:31:00.000Z",
+        "newest": "2026-12-04T14:42:44.000Z",
         "precision": {
-          "address": 13,
+          "address": 14,
           "city": 1
         }
       },
@@ -2039,8 +2150,8 @@
         "total": 80,
         "geocoded": 80,
         "last7": 0,
-        "last30": 18,
-        "newest": "2026-11-27T19:13:00.000Z",
+        "last30": 19,
+        "newest": "2026-12-04T20:30:00.000Z",
         "precision": {
           "address": 79,
           "city": 1
@@ -2082,14 +2193,14 @@
     "FL-St.-Johns": {
       "slug": "FL-St.-Johns",
       "news": {
-        "total": 11,
-        "geocoded": 11,
+        "total": 12,
+        "geocoded": 12,
         "last7": 0,
-        "last30": 1,
-        "newest": "2026-11-27T19:07:14.000Z",
+        "last30": 2,
+        "newest": "2026-12-03T20:57:44.000Z",
         "precision": {
-          "address": 8,
-          "city": 3
+          "city": 4,
+          "address": 8
         }
       },
       "outline": {
@@ -2105,14 +2216,14 @@
     "FL-St.-Lucie": {
       "slug": "FL-St.-Lucie",
       "news": {
-        "total": 20,
-        "geocoded": 20,
+        "total": 21,
+        "geocoded": 21,
         "last7": 0,
-        "last30": 0,
-        "newest": "2026-09-24T06:07:00.000Z",
+        "last30": 2,
+        "newest": "2026-12-06T07:43:03.000Z",
         "precision": {
-          "address": 10,
-          "city": 10
+          "address": 12,
+          "city": 9
         }
       },
       "outline": {
@@ -2131,7 +2242,7 @@
         "total": 3,
         "geocoded": 3,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T13:38:28.000Z",
         "precision": {
           "address": 3
@@ -2153,7 +2264,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:42:00.000Z",
         "precision": {
           "city": 1
@@ -2196,13 +2307,13 @@
     "GA-Clayton": {
       "slug": "GA-Clayton",
       "news": {
-        "total": 14,
-        "geocoded": 14,
+        "total": 16,
+        "geocoded": 16,
         "last7": 0,
-        "last30": 3,
-        "newest": "2026-11-29T14:45:00.000Z",
+        "last30": 5,
+        "newest": "2026-12-07T05:00:00.000Z",
         "precision": {
-          "address": 14
+          "address": 16
         }
       },
       "outline": {
@@ -2265,11 +2376,11 @@
         "total": 80,
         "geocoded": 80,
         "last7": 0,
-        "last30": 19,
-        "newest": "2026-11-24T21:05:18.000Z",
+        "last30": 23,
+        "newest": "2026-12-06T16:30:00.000Z",
         "precision": {
-          "address": 73,
-          "city": 7
+          "address": 72,
+          "city": 8
         }
       },
       "outline": {
@@ -2279,6 +2390,28 @@
           "e": 34.18629,
           "s": -84.85116,
           "n": -84.09764
+        }
+      }
+    },
+    "GA-Glynn": {
+      "slug": "GA-Glynn",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T14:38:45.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 1241,
+        "bbox": {
+          "w": 31.01249,
+          "e": 31.45302,
+          "s": -81.78263,
+          "n": -81.26905
         }
       }
     },
@@ -2307,13 +2440,13 @@
     "GA-Henry": {
       "slug": "GA-Henry",
       "news": {
-        "total": 14,
-        "geocoded": 14,
+        "total": 15,
+        "geocoded": 15,
         "last7": 0,
         "last30": 5,
-        "newest": "2026-11-25T20:15:00.000Z",
+        "newest": "2026-12-01T05:00:00.000Z",
         "precision": {
-          "address": 13,
+          "address": 14,
           "city": 1
         }
       },
@@ -2394,6 +2527,28 @@
         }
       }
     },
+    "GA-Richmond": {
+      "slug": "GA-Richmond",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-02T20:21:57.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 1783,
+        "bbox": {
+          "w": 33.22716,
+          "e": 33.54493,
+          "s": -82.3535,
+          "n": -81.82834
+        }
+      }
+    },
     "IA-Bremer": {
       "slug": "IA-Bremer",
       "news": {
@@ -2422,7 +2577,7 @@
         "total": 5,
         "geocoded": 5,
         "last7": 0,
-        "last30": 5,
+        "last30": 4,
         "newest": "2026-11-25T14:58:42.000Z",
         "precision": {
           "city": 4,
@@ -2445,7 +2600,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T22:10:41.000Z",
         "precision": {
           "address": 1
@@ -2467,7 +2622,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:01:06.000Z",
         "precision": {
           "address": 1
@@ -2489,7 +2644,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -2530,14 +2685,14 @@
     "IA-Story": {
       "slug": "IA-Story",
       "news": {
-        "total": 4,
-        "geocoded": 4,
+        "total": 5,
+        "geocoded": 5,
         "last7": 0,
-        "last30": 4,
-        "newest": "2026-11-25T19:47:50.000Z",
+        "last30": 2,
+        "newest": "2026-12-04T16:08:49.000Z",
         "precision": {
-          "city": 1,
-          "address": 3
+          "address": 4,
+          "city": 1
         }
       },
       "outline": {
@@ -2578,7 +2733,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -2600,7 +2755,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:01:06.000Z",
         "precision": {
           "address": 1
@@ -2622,7 +2777,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T16:00:35.000Z",
         "precision": {
           "city": 1
@@ -2667,7 +2822,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-25T15:19:05.000Z",
         "precision": {
           "address": 2
@@ -2689,7 +2844,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T16:26:07.000Z",
         "precision": {
           "city": 1
@@ -2711,7 +2866,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T19:15:30.000Z",
         "precision": {
           "address": 1
@@ -2733,7 +2888,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T18:26:52.000Z",
         "precision": {
           "address": 1
@@ -2777,7 +2932,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -2862,12 +3017,13 @@
     "IL-Will": {
       "slug": "IL-Will",
       "news": {
-        "total": 6,
-        "geocoded": 6,
+        "total": 8,
+        "geocoded": 8,
         "last7": 0,
-        "last30": 6,
-        "newest": "2026-11-25T15:21:38.000Z",
+        "last30": 5,
+        "newest": "2026-12-04T14:55:26.000Z",
         "precision": {
+          "city": 2,
           "address": 6
         }
       },
@@ -2900,6 +3056,28 @@
           "e": 41.27093,
           "s": -85.33828,
           "n": -84.80292
+        }
+      }
+    },
+    "IN-Daviess": {
+      "slug": "IN-Daviess",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T22:40:31.000Z",
+        "precision": {
+          "address": 1
+        }
+      },
+      "outline": {
+        "points": 1390,
+        "bbox": {
+          "w": 38.49037,
+          "e": 38.9042,
+          "s": -87.27941,
+          "n": -86.90412
         }
       }
     },
@@ -2975,7 +3153,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:01:06.000Z",
         "precision": {
           "address": 1
@@ -2988,6 +3166,28 @@
           "e": 38.42268,
           "s": -86.3296,
           "n": -85.89961
+        }
+      }
+    },
+    "IN-Hendricks": {
+      "slug": "IN-Hendricks",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T14:55:26.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 280,
+        "bbox": {
+          "w": 39.60075,
+          "e": 39.92417,
+          "s": -86.69533,
+          "n": -86.32537
         }
       }
     },
@@ -3019,7 +3219,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -3041,7 +3241,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T22:10:41.000Z",
         "precision": {
           "address": 1
@@ -3063,7 +3263,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -3082,13 +3282,13 @@
     "IN-Marion": {
       "slug": "IN-Marion",
       "news": {
-        "total": 1,
-        "geocoded": 1,
+        "total": 2,
+        "geocoded": 2,
         "last7": 0,
         "last30": 1,
-        "newest": "2026-11-13T13:56:23.000Z",
+        "newest": "2026-12-04T15:23:35.000Z",
         "precision": {
-          "city": 1
+          "city": 2
         }
       },
       "outline": {
@@ -3098,6 +3298,28 @@
           "e": 39.92739,
           "s": -86.32812,
           "n": -85.93738
+        }
+      }
+    },
+    "IN-Miami": {
+      "slug": "IN-Miami",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-03T22:10:44.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 177,
+        "bbox": {
+          "w": 40.56265,
+          "e": 40.9992,
+          "s": -86.16914,
+          "n": -85.86364
         }
       }
     },
@@ -3129,7 +3351,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T18:26:52.000Z",
         "precision": {
           "address": 1
@@ -3195,7 +3417,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-25T15:19:05.000Z",
         "precision": {
           "address": 2
@@ -3217,7 +3439,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -3225,6 +3447,28 @@
       },
       "outline": {
         "points": 239,
+        "bbox": {
+          "w": 180,
+          "e": -180,
+          "s": 90,
+          "n": -90
+        }
+      }
+    },
+    "KS-Johnson": {
+      "slug": "KS-Johnson",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T14:54:00.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 403,
         "bbox": {
           "w": 180,
           "e": -180,
@@ -3247,6 +3491,50 @@
       },
       "outline": {
         "points": 231,
+        "bbox": {
+          "w": 180,
+          "e": -180,
+          "s": 90,
+          "n": -90
+        }
+      }
+    },
+    "KS-Miami": {
+      "slug": "KS-Miami",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-03T22:10:44.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 231,
+        "bbox": {
+          "w": 180,
+          "e": -180,
+          "s": 90,
+          "n": -90
+        }
+      }
+    },
+    "KS-Washington": {
+      "slug": "KS-Washington",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T22:40:31.000Z",
+        "precision": {
+          "address": 1
+        }
+      },
+      "outline": {
+        "points": 331,
         "bbox": {
           "w": 180,
           "e": -180,
@@ -3327,7 +3615,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T16:00:35.000Z",
         "precision": {
           "city": 1
@@ -3349,7 +3637,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -3431,6 +3719,28 @@
         }
       }
     },
+    "KY-Woodford": {
+      "slug": "KY-Woodford",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T14:38:45.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 1042,
+        "bbox": {
+          "w": 37.84702,
+          "e": 38.19543,
+          "s": -84.866,
+          "n": -84.62508
+        }
+      }
+    },
     "LA-East-Baton-Rouge-Parish": {
       "slug": "LA-East-Baton-Rouge-Parish",
       "news": {
@@ -3460,7 +3770,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -3482,7 +3792,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T22:10:41.000Z",
         "precision": {
           "address": 1
@@ -3504,7 +3814,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:50:56.000Z",
         "precision": {
           "city": 1
@@ -3526,7 +3836,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T18:26:52.000Z",
         "precision": {
           "address": 1
@@ -3548,7 +3858,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-25T15:19:05.000Z",
         "precision": {
           "address": 2
@@ -3564,13 +3874,79 @@
         }
       }
     },
+    "MA-Suffolk": {
+      "slug": "MA-Suffolk",
+      "news": {
+        "total": 2,
+        "geocoded": 2,
+        "last7": 0,
+        "last30": 2,
+        "newest": "2026-12-04T20:56:58.000Z",
+        "precision": {
+          "city": 2
+        }
+      },
+      "outline": {
+        "points": 821,
+        "bbox": {
+          "w": 42.22791,
+          "e": 42.45012,
+          "s": -71.19125,
+          "n": -70.64807
+        }
+      }
+    },
+    "MD-Caroline": {
+      "slug": "MD-Caroline",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T15:23:35.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 1110,
+        "bbox": {
+          "w": 38.63536,
+          "e": 39.14334,
+          "s": -76.01504,
+          "n": -75.70745
+        }
+      }
+    },
+    "MD-Frederick": {
+      "slug": "MD-Frederick",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T14:38:45.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 2450,
+        "bbox": {
+          "w": 39.22027,
+          "e": 39.72005,
+          "s": -77.67716,
+          "n": -77.10672
+        }
+      }
+    },
     "MD-Garrett": {
       "slug": "MD-Garrett",
       "news": {
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T22:25:09.000Z",
         "precision": {
           "address": 1
@@ -3592,7 +3968,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:01:06.000Z",
         "precision": {
           "address": 1
@@ -3608,15 +3984,38 @@
         }
       }
     },
+    "MD-Washington": {
+      "slug": "MD-Washington",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T22:40:31.000Z",
+        "precision": {
+          "address": 1
+        }
+      },
+      "outline": {
+        "points": 2800,
+        "bbox": {
+          "w": 39.31842,
+          "e": 39.72288,
+          "s": -78.36348,
+          "n": -77.46907
+        }
+      }
+    },
     "ME-Cumberland": {
       "slug": "ME-Cumberland",
       "news": {
-        "total": 3,
-        "geocoded": 3,
+        "total": 4,
+        "geocoded": 4,
         "last7": 0,
-        "last30": 3,
-        "newest": "2026-11-20T22:29:52.000Z",
+        "last30": 4,
+        "newest": "2026-12-04T14:38:45.000Z",
         "precision": {
+          "address": 1,
           "city": 3
         }
       },
@@ -3636,7 +4035,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-25T15:19:05.000Z",
         "precision": {
           "address": 2
@@ -3652,16 +4051,60 @@
         }
       }
     },
+    "ME-Kennebec": {
+      "slug": "ME-Kennebec",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T14:38:45.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 1449,
+        "bbox": {
+          "w": 44.10766,
+          "e": 44.72027,
+          "s": -70.13274,
+          "n": -69.37242
+        }
+      }
+    },
+    "ME-Penobscot": {
+      "slug": "ME-Penobscot",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T14:38:45.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 693,
+        "bbox": {
+          "w": 44.64402,
+          "e": 46.39578,
+          "s": -69.35567,
+          "n": -67.93976
+        }
+      }
+    },
     "ME-York": {
       "slug": "ME-York",
       "news": {
-        "total": 7,
-        "geocoded": 7,
+        "total": 8,
+        "geocoded": 8,
         "last7": 0,
-        "last30": 7,
-        "newest": "2026-11-25T14:56:00.000Z",
+        "last30": 6,
+        "newest": "2026-12-04T21:16:57.000Z",
         "precision": {
-          "address": 5,
+          "address": 6,
           "city": 2
         }
       },
@@ -3681,7 +4124,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:01:06.000Z",
         "precision": {
           "address": 1
@@ -3725,7 +4168,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T22:25:09.000Z",
         "precision": {
           "address": 1
@@ -3791,7 +4234,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -3873,13 +4316,57 @@
         }
       }
     },
+    "MO-Chariton": {
+      "slug": "MO-Chariton",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T14:38:45.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 1109,
+        "bbox": {
+          "w": 180,
+          "e": -180,
+          "s": 90,
+          "n": -90
+        }
+      }
+    },
+    "MO-Clay": {
+      "slug": "MO-Clay",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T20:10:06.000Z",
+        "precision": {
+          "address": 1
+        }
+      },
+      "outline": {
+        "points": 352,
+        "bbox": {
+          "w": 180,
+          "e": -180,
+          "s": 90,
+          "n": -90
+        }
+      }
+    },
     "MO-Dallas": {
       "slug": "MO-Dallas",
       "news": {
         "total": 3,
         "geocoded": 3,
         "last7": 0,
-        "last30": 3,
+        "last30": 2,
         "newest": "2026-11-20T15:03:42.000Z",
         "precision": {
           "city": 3
@@ -3901,7 +4388,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T21:48:05.000Z",
         "precision": {
           "city": 1
@@ -3923,7 +4410,7 @@
         "total": 3,
         "geocoded": 3,
         "last7": 0,
-        "last30": 3,
+        "last30": 2,
         "newest": "2026-11-25T15:19:05.000Z",
         "precision": {
           "address": 3
@@ -3961,6 +4448,29 @@
         }
       }
     },
+    "MO-Jackson": {
+      "slug": "MO-Jackson",
+      "news": {
+        "total": 2,
+        "geocoded": 2,
+        "last7": 0,
+        "last30": 2,
+        "newest": "2026-12-04T20:10:06.000Z",
+        "precision": {
+          "address": 1,
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 468,
+        "bbox": {
+          "w": 180,
+          "e": -180,
+          "s": 90,
+          "n": -90
+        }
+      }
+    },
     "MO-Lafayette": {
       "slug": "MO-Lafayette",
       "news": {
@@ -3989,7 +4499,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -3997,6 +4507,28 @@
       },
       "outline": {
         "points": 136,
+        "bbox": {
+          "w": 180,
+          "e": -180,
+          "s": 90,
+          "n": -90
+        }
+      }
+    },
+    "MO-Platte": {
+      "slug": "MO-Platte",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T14:54:00.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 369,
         "bbox": {
           "w": 180,
           "e": -180,
@@ -4055,7 +4587,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:01:06.000Z",
         "precision": {
           "address": 1
@@ -4077,7 +4609,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T22:10:41.000Z",
         "precision": {
           "address": 1
@@ -4121,7 +4653,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "address": 1
@@ -4165,7 +4697,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 0,
         "newest": "2026-11-13T18:26:52.000Z",
         "precision": {
           "address": 1,
@@ -4188,7 +4720,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T21:41:14.000Z",
         "precision": {
           "address": 1
@@ -4210,7 +4742,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -4229,12 +4761,13 @@
     "MT-Park": {
       "slug": "MT-Park",
       "news": {
-        "total": 1,
-        "geocoded": 1,
+        "total": 2,
+        "geocoded": 2,
         "last7": 0,
         "last30": 1,
-        "newest": "2026-11-13T22:25:09.000Z",
+        "newest": "2026-12-04T14:54:00.000Z",
         "precision": {
+          "city": 1,
           "address": 1
         }
       },
@@ -4276,7 +4809,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:42:00.000Z",
         "precision": {
           "city": 1
@@ -4298,7 +4831,7 @@
         "total": 4,
         "geocoded": 4,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:39:01.000Z",
         "precision": {
           "address": 4
@@ -4317,13 +4850,13 @@
     "NC-Cabarrus": {
       "slug": "NC-Cabarrus",
       "news": {
-        "total": 13,
-        "geocoded": 13,
+        "total": 10,
+        "geocoded": 10,
         "last7": 0,
-        "last30": 3,
+        "last30": 2,
         "newest": "2026-11-20T19:30:01.000Z",
         "precision": {
-          "address": 13
+          "address": 10
         }
       },
       "outline": {
@@ -4383,13 +4916,13 @@
     "NC-Cumberland": {
       "slug": "NC-Cumberland",
       "news": {
-        "total": 42,
-        "geocoded": 42,
+        "total": 44,
+        "geocoded": 44,
         "last7": 0,
-        "last30": 7,
-        "newest": "2026-11-25T15:40:19.000Z",
+        "last30": 6,
+        "newest": "2026-12-04T18:31:55.000Z",
         "precision": {
-          "address": 42
+          "address": 44
         }
       },
       "outline": {
@@ -4405,14 +4938,14 @@
     "NC-Davidson": {
       "slug": "NC-Davidson",
       "news": {
-        "total": 4,
-        "geocoded": 4,
+        "total": 5,
+        "geocoded": 5,
         "last7": 0,
-        "last30": 1,
-        "newest": "2026-11-25T15:21:38.000Z",
+        "last30": 2,
+        "newest": "2026-12-04T15:23:35.000Z",
         "precision": {
-          "address": 2,
-          "city": 2
+          "city": 3,
+          "address": 2
         }
       },
       "outline": {
@@ -4428,12 +4961,13 @@
     "NC-Durham": {
       "slug": "NC-Durham",
       "news": {
-        "total": 4,
-        "geocoded": 4,
+        "total": 5,
+        "geocoded": 5,
         "last7": 0,
-        "last30": 1,
-        "newest": "2026-11-24T13:09:31.000Z",
+        "last30": 2,
+        "newest": "2026-12-05T13:00:00.000Z",
         "precision": {
+          "city": 1,
           "address": 4
         }
       },
@@ -4453,7 +4987,7 @@
         "total": 6,
         "geocoded": 6,
         "last7": 0,
-        "last30": 2,
+        "last30": 0,
         "newest": "2026-11-13T18:26:52.000Z",
         "precision": {
           "address": 5,
@@ -4517,14 +5051,14 @@
     "NC-Johnston": {
       "slug": "NC-Johnston",
       "news": {
-        "total": 5,
-        "geocoded": 5,
+        "total": 6,
+        "geocoded": 6,
         "last7": 0,
-        "last30": 0,
-        "newest": "2026-10-12T14:57:57.000Z",
+        "last30": 1,
+        "newest": "2026-12-06T23:03:14.000Z",
         "precision": {
-          "city": 1,
-          "address": 4
+          "address": 5,
+          "city": 1
         }
       },
       "outline": {
@@ -4543,7 +5077,7 @@
         "total": 5,
         "geocoded": 5,
         "last7": 0,
-        "last30": 3,
+        "last30": 2,
         "newest": "2026-11-20T15:16:42.000Z",
         "precision": {
           "city": 1,
@@ -4588,7 +5122,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T22:10:41.000Z",
         "precision": {
           "address": 1
@@ -4723,7 +5257,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T21:10:07.000Z",
         "precision": {
           "address": 1
@@ -4789,7 +5323,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1,
@@ -4834,7 +5368,7 @@
         "total": 4,
         "geocoded": 4,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T19:56:00.000Z",
         "precision": {
           "city": 2,
@@ -4854,14 +5388,14 @@
     "NC-Wake": {
       "slug": "NC-Wake",
       "news": {
-        "total": 22,
-        "geocoded": 22,
+        "total": 20,
+        "geocoded": 20,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-11T15:00:26.000Z",
         "precision": {
           "city": 11,
-          "address": 11
+          "address": 9
         }
       },
       "outline": {
@@ -4880,7 +5414,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:42:00.000Z",
         "precision": {
           "city": 1
@@ -4924,7 +5458,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T19:15:30.000Z",
         "precision": {
           "address": 1
@@ -4946,7 +5480,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T16:19:21.000Z",
         "precision": {
           "address": 1
@@ -5012,7 +5546,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T16:00:35.000Z",
         "precision": {
           "city": 1
@@ -5056,7 +5590,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:42:00.000Z",
         "precision": {
           "city": 1
@@ -5078,7 +5612,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T22:10:41.000Z",
         "precision": {
           "address": 1
@@ -5100,7 +5634,7 @@
         "total": 3,
         "geocoded": 3,
         "last7": 0,
-        "last30": 3,
+        "last30": 1,
         "newest": "2026-11-25T14:56:00.000Z",
         "precision": {
           "address": 3
@@ -5144,7 +5678,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -5210,7 +5744,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-25T15:19:05.000Z",
         "precision": {
           "address": 2
@@ -5232,7 +5766,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T18:26:52.000Z",
         "precision": {
           "address": 1
@@ -5320,7 +5854,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T18:26:52.000Z",
         "precision": {
           "address": 1
@@ -5339,12 +5873,13 @@
     "NJ-Union": {
       "slug": "NJ-Union",
       "news": {
-        "total": 1,
-        "geocoded": 1,
+        "total": 2,
+        "geocoded": 2,
         "last7": 0,
-        "last30": 1,
-        "newest": "2026-11-19T17:30:35.000Z",
+        "last30": 2,
+        "newest": "2026-12-04T14:55:26.000Z",
         "precision": {
+          "city": 1,
           "address": 1
         }
       },
@@ -5355,6 +5890,28 @@
           "e": 40.73964,
           "s": -74.46329,
           "n": -74.13578
+        }
+      }
+    },
+    "NJ-Warren": {
+      "slug": "NJ-Warren",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T22:40:31.000Z",
+        "precision": {
+          "address": 1
+        }
+      },
+      "outline": {
+        "points": 1660,
+        "bbox": {
+          "w": 40.59178,
+          "e": 41.09441,
+          "s": -75.20392,
+          "n": -74.76942
         }
       }
     },
@@ -5408,7 +5965,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-20T15:02:32.000Z",
         "precision": {
           "city": 2
@@ -5421,6 +5978,28 @@
           "e": 42.82258,
           "s": -74.26486,
           "n": -73.67676
+        }
+      }
+    },
+    "NY-Broome": {
+      "slug": "NY-Broome",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T19:40:51.000Z",
+        "precision": {
+          "address": 1
+        }
+      },
+      "outline": {
+        "points": 353,
+        "bbox": {
+          "w": 41.99786,
+          "e": 42.4157,
+          "s": -76.13018,
+          "n": -75.35965
         }
       }
     },
@@ -5474,7 +6053,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-25T15:19:05.000Z",
         "precision": {
           "address": 2
@@ -5496,7 +6075,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:01:06.000Z",
         "precision": {
           "address": 1
@@ -5512,13 +6091,35 @@
         }
       }
     },
+    "NY-Kings": {
+      "slug": "NY-Kings",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T19:17:33.000Z",
+        "precision": {
+          "address": 1
+        }
+      },
+      "outline": {
+        "points": 286,
+        "bbox": {
+          "w": 40.55104,
+          "e": 40.73942,
+          "s": -74.05663,
+          "n": -73.83304
+        }
+      }
+    },
     "NY-Madison": {
       "slug": "NY-Madison",
       "news": {
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -5556,16 +6157,38 @@
         }
       }
     },
+    "NY-Nassau": {
+      "slug": "NY-Nassau",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T15:20:02.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 421,
+        "bbox": {
+          "w": 40.52051,
+          "e": 40.98901,
+          "s": -73.78019,
+          "n": -73.42328
+        }
+      }
+    },
     "NY-New-York": {
       "slug": "NY-New-York",
       "news": {
-        "total": 8,
-        "geocoded": 8,
+        "total": 9,
+        "geocoded": 9,
         "last7": 0,
-        "last30": 8,
-        "newest": "2026-11-25T14:56:00.000Z",
+        "last30": 6,
+        "newest": "2026-12-04T21:16:57.000Z",
         "precision": {
-          "address": 7,
+          "address": 8,
           "city": 1
         }
       },
@@ -5585,7 +6208,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T21:10:07.000Z",
         "precision": {
           "address": 1
@@ -5607,7 +6230,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T21:10:07.000Z",
         "precision": {
           "address": 1
@@ -5629,7 +6252,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T16:19:21.000Z",
         "precision": {
           "address": 1
@@ -5651,7 +6274,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-25T14:55:33.000Z",
         "precision": {
           "city": 1,
@@ -5674,7 +6297,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T18:26:52.000Z",
         "precision": {
           "address": 1
@@ -5696,7 +6319,7 @@
         "total": 4,
         "geocoded": 4,
         "last7": 0,
-        "last30": 4,
+        "last30": 3,
         "newest": "2026-11-25T15:33:48.000Z",
         "precision": {
           "city": 2,
@@ -5719,7 +6342,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:01:06.000Z",
         "precision": {
           "address": 1
@@ -5763,7 +6386,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -5779,15 +6402,38 @@
         }
       }
     },
+    "OH-Medina": {
+      "slug": "OH-Medina",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T14:38:45.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 121,
+        "bbox": {
+          "w": 40.9882,
+          "e": 41.27725,
+          "s": -82.17337,
+          "n": -81.68495
+        }
+      }
+    },
     "OH-Miami": {
       "slug": "OH-Miami",
       "news": {
-        "total": 2,
-        "geocoded": 2,
+        "total": 3,
+        "geocoded": 3,
         "last7": 0,
-        "last30": 2,
-        "newest": "2026-11-13T19:15:30.000Z",
+        "last30": 1,
+        "newest": "2026-12-03T22:10:44.000Z",
         "precision": {
+          "city": 1,
           "address": 2
         }
       },
@@ -5807,7 +6453,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-25T15:21:38.000Z",
         "precision": {
           "address": 2
@@ -5842,6 +6488,28 @@
           "e": 41.35117,
           "s": -81.68849,
           "n": -81.39167
+        }
+      }
+    },
+    "OH-Washington": {
+      "slug": "OH-Washington",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T22:40:31.000Z",
+        "precision": {
+          "address": 1
+        }
+      },
+      "outline": {
+        "points": 793,
+        "bbox": {
+          "w": 39.21591,
+          "e": 39.64598,
+          "s": -81.85324,
+          "n": -81.03678
         }
       }
     },
@@ -5889,6 +6557,28 @@
         }
       }
     },
+    "OK-Ottawa": {
+      "slug": "OK-Ottawa",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-03T22:10:44.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 290,
+        "bbox": {
+          "w": 180,
+          "e": -180,
+          "s": 90,
+          "n": -90
+        }
+      }
+    },
     "OK-Texas": {
       "slug": "OK-Texas",
       "news": {
@@ -5917,7 +6607,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T16:19:21.000Z",
         "precision": {
           "address": 1
@@ -5939,7 +6629,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T18:26:52.000Z",
         "precision": {
           "address": 1
@@ -5983,7 +6673,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T18:26:52.000Z",
         "precision": {
           "address": 1
@@ -6027,7 +6717,7 @@
         "total": 4,
         "geocoded": 4,
         "last7": 0,
-        "last30": 4,
+        "last30": 3,
         "newest": "2026-11-25T15:33:48.000Z",
         "precision": {
           "city": 3,
@@ -6066,16 +6756,38 @@
         }
       }
     },
+    "OR-Washington": {
+      "slug": "OR-Washington",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T22:40:31.000Z",
+        "precision": {
+          "address": 1
+        }
+      },
+      "outline": {
+        "points": 255,
+        "bbox": {
+          "w": 180,
+          "e": -180,
+          "s": 90,
+          "n": -90
+        }
+      }
+    },
     "PA-Adams": {
       "slug": "PA-Adams",
       "news": {
-        "total": 4,
-        "geocoded": 4,
+        "total": 3,
+        "geocoded": 3,
         "last7": 0,
         "last30": 0,
         "newest": "2026-11-05T05:00:00.000Z",
         "precision": {
-          "address": 4
+          "address": 3
         }
       },
       "outline": {
@@ -6113,13 +6825,13 @@
     "PA-Beaver": {
       "slug": "PA-Beaver",
       "news": {
-        "total": 5,
-        "geocoded": 5,
+        "total": 6,
+        "geocoded": 6,
         "last7": 0,
-        "last30": 1,
-        "newest": "2026-11-24T03:11:06.000Z",
+        "last30": 2,
+        "newest": "2026-12-01T18:04:20.000Z",
         "precision": {
-          "address": 5
+          "address": 6
         }
       },
       "outline": {
@@ -6135,13 +6847,13 @@
     "PA-Berks": {
       "slug": "PA-Berks",
       "news": {
-        "total": 3,
-        "geocoded": 3,
+        "total": 4,
+        "geocoded": 4,
         "last7": 0,
-        "last30": 0,
-        "newest": "2026-10-19T09:18:00.000Z",
+        "last30": 1,
+        "newest": "2026-12-03T10:15:00.000Z",
         "precision": {
-          "address": 3
+          "address": 4
         }
       },
       "outline": {
@@ -6201,13 +6913,13 @@
     "PA-Centre": {
       "slug": "PA-Centre",
       "news": {
-        "total": 4,
-        "geocoded": 4,
+        "total": 5,
+        "geocoded": 5,
         "last7": 0,
         "last30": 3,
-        "newest": "2026-11-28T23:33:37.000Z",
+        "newest": "2026-12-05T08:00:00.000Z",
         "precision": {
-          "address": 4
+          "address": 5
         }
       },
       "outline": {
@@ -6333,7 +7045,7 @@
         "total": 6,
         "geocoded": 6,
         "last7": 0,
-        "last30": 2,
+        "last30": 0,
         "newest": "2026-11-14T02:15:00.000Z",
         "precision": {
           "address": 5,
@@ -6398,13 +7110,13 @@
     "PA-Erie": {
       "slug": "PA-Erie",
       "news": {
-        "total": 6,
-        "geocoded": 6,
+        "total": 7,
+        "geocoded": 7,
         "last7": 0,
-        "last30": 1,
-        "newest": "2026-11-24T22:59:00.000Z",
+        "last30": 2,
+        "newest": "2026-12-03T23:33:00.000Z",
         "precision": {
-          "address": 6
+          "address": 7
         }
       },
       "outline": {
@@ -6487,7 +7199,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-10T11:00:28.000Z",
         "precision": {
           "city": 1,
@@ -6663,7 +7375,7 @@
         "total": 4,
         "geocoded": 4,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-16T02:45:00.000Z",
         "precision": {
           "address": 4
@@ -6707,8 +7419,8 @@
         "total": 80,
         "geocoded": 80,
         "last7": 0,
-        "last30": 21,
-        "newest": "2026-11-28T13:00:40.000Z",
+        "last30": 16,
+        "newest": "2026-12-05T13:16:58.000Z",
         "precision": {
           "address": 76,
           "city": 4
@@ -6747,13 +7459,13 @@
     "PA-Somerset": {
       "slug": "PA-Somerset",
       "news": {
-        "total": 2,
-        "geocoded": 2,
+        "total": 3,
+        "geocoded": 3,
         "last7": 0,
-        "last30": 1,
-        "newest": "2026-11-23T13:30:04.000Z",
+        "last30": 2,
+        "newest": "2026-12-05T11:50:00.000Z",
         "precision": {
-          "address": 2
+          "address": 3
         }
       },
       "outline": {
@@ -6791,13 +7503,13 @@
     "PA-Venango": {
       "slug": "PA-Venango",
       "news": {
-        "total": 6,
-        "geocoded": 6,
+        "total": 5,
+        "geocoded": 5,
         "last7": 0,
-        "last30": 6,
+        "last30": 3,
         "newest": "2026-11-28T14:00:09.000Z",
         "precision": {
-          "address": 6
+          "address": 5
         }
       },
       "outline": {
@@ -6813,14 +7525,14 @@
     "PA-Washington": {
       "slug": "PA-Washington",
       "news": {
-        "total": 9,
-        "geocoded": 9,
+        "total": 13,
+        "geocoded": 13,
         "last7": 0,
-        "last30": 3,
-        "newest": "2026-11-25T17:20:02.000Z",
+        "last30": 7,
+        "newest": "2026-12-04T22:40:31.000Z",
         "precision": {
-          "address": 8,
-          "city": 1
+          "address": 11,
+          "city": 2
         }
       },
       "outline": {
@@ -6836,13 +7548,13 @@
     "PA-York": {
       "slug": "PA-York",
       "news": {
-        "total": 14,
-        "geocoded": 14,
+        "total": 16,
+        "geocoded": 16,
         "last7": 0,
-        "last30": 7,
-        "newest": "2026-11-25T14:56:00.000Z",
+        "last30": 6,
+        "newest": "2026-12-04T21:16:57.000Z",
         "precision": {
-          "address": 12,
+          "address": 14,
           "city": 2
         }
       },
@@ -6853,6 +7565,28 @@
           "e": 40.2266,
           "s": -77.13714,
           "n": -76.23971
+        }
+      }
+    },
+    "RI-Washington": {
+      "slug": "RI-Washington",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T22:40:31.000Z",
+        "precision": {
+          "address": 1
+        }
+      },
+      "outline": {
+        "points": 705,
+        "bbox": {
+          "w": 41.09583,
+          "e": 41.65495,
+          "s": -71.90726,
+          "n": -71.38054
         }
       }
     },
@@ -7038,7 +7772,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T18:26:52.000Z",
         "precision": {
           "address": 1,
@@ -7150,7 +7884,7 @@
         "total": 7,
         "geocoded": 7,
         "last7": 0,
-        "last30": 3,
+        "last30": 2,
         "newest": "2026-11-20T19:05:31.000Z",
         "precision": {
           "city": 2,
@@ -7195,7 +7929,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -7239,7 +7973,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T16:00:35.000Z",
         "precision": {
           "city": 1
@@ -7261,7 +7995,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-25T15:19:05.000Z",
         "precision": {
           "address": 1,
@@ -7284,7 +8018,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T22:25:09.000Z",
         "precision": {
           "address": 1
@@ -7350,7 +8084,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-12T22:10:41.000Z",
         "precision": {
           "address": 1
@@ -7372,7 +8106,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -7394,7 +8128,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:50:56.000Z",
         "precision": {
           "city": 1
@@ -7435,13 +8169,13 @@
     "TN-Sumner": {
       "slug": "TN-Sumner",
       "news": {
-        "total": 2,
-        "geocoded": 2,
+        "total": 3,
+        "geocoded": 3,
         "last7": 0,
-        "last30": 2,
-        "newest": "2026-11-20T22:29:52.000Z",
+        "last30": 3,
+        "newest": "2026-12-04T14:38:45.000Z",
         "precision": {
-          "city": 2
+          "city": 3
         }
       },
       "outline": {
@@ -7526,7 +8260,7 @@
         "total": 7,
         "geocoded": 7,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-25T15:18:27.000Z",
         "precision": {
           "address": 5,
@@ -7569,13 +8303,13 @@
     "TX-Brazos": {
       "slug": "TX-Brazos",
       "news": {
-        "total": 6,
-        "geocoded": 6,
+        "total": 7,
+        "geocoded": 7,
         "last7": 0,
-        "last30": 1,
-        "newest": "2026-11-16T05:00:52.000Z",
+        "last30": 2,
+        "newest": "2026-12-07T07:00:46.000Z",
         "precision": {
-          "address": 5,
+          "address": 6,
           "city": 1
         }
       },
@@ -7612,14 +8346,14 @@
     "TX-Collin": {
       "slug": "TX-Collin",
       "news": {
-        "total": 36,
-        "geocoded": 36,
+        "total": 37,
+        "geocoded": 37,
         "last7": 0,
-        "last30": 9,
-        "newest": "2026-11-25T15:33:48.000Z",
+        "last30": 7,
+        "newest": "2026-12-02T18:30:00.000Z",
         "precision": {
-          "city": 4,
-          "address": 32
+          "address": 33,
+          "city": 4
         }
       },
       "outline": {
@@ -7660,7 +8394,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T16:22:08.000Z",
         "precision": {
           "city": 1
@@ -7682,7 +8416,7 @@
         "total": 29,
         "geocoded": 29,
         "last7": 0,
-        "last30": 12,
+        "last30": 9,
         "newest": "2026-11-25T15:16:17.000Z",
         "precision": {
           "city": 17,
@@ -7702,14 +8436,14 @@
     "TX-Denton": {
       "slug": "TX-Denton",
       "news": {
-        "total": 20,
-        "geocoded": 20,
+        "total": 22,
+        "geocoded": 22,
         "last7": 0,
-        "last30": 0,
-        "newest": "2026-10-26T06:14:59.000Z",
+        "last30": 2,
+        "newest": "2026-12-06T22:00:13.000Z",
         "precision": {
-          "address": 16,
-          "city": 4
+          "city": 6,
+          "address": 16
         }
       },
       "outline": {
@@ -7750,7 +8484,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T16:51:23.000Z",
         "precision": {
           "city": 1
@@ -7772,7 +8506,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T23:29:48.000Z",
         "precision": {
           "city": 1
@@ -7945,14 +8679,14 @@
     "TX-Harris": {
       "slug": "TX-Harris",
       "news": {
-        "total": 47,
-        "geocoded": 47,
+        "total": 54,
+        "geocoded": 54,
         "last7": 0,
-        "last30": 16,
-        "newest": "2026-11-25T22:58:11.000Z",
+        "last30": 20,
+        "newest": "2026-12-05T14:58:56.000Z",
         "precision": {
-          "address": 36,
-          "city": 11
+          "address": 41,
+          "city": 13
         }
       },
       "outline": {
@@ -7971,7 +8705,7 @@
         "total": 20,
         "geocoded": 20,
         "last7": 0,
-        "last30": 3,
+        "last30": 1,
         "newest": "2026-11-18T21:10:00.000Z",
         "precision": {
           "address": 18,
@@ -8016,7 +8750,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 2
@@ -8120,12 +8854,13 @@
     "TX-Kleberg": {
       "slug": "TX-Kleberg",
       "news": {
-        "total": 1,
-        "geocoded": 1,
+        "total": 2,
+        "geocoded": 2,
         "last7": 0,
-        "last30": 0,
-        "newest": "2026-11-02T15:12:14.000Z",
+        "last30": 1,
+        "newest": "2026-12-04T15:09:30.000Z",
         "precision": {
+          "city": 1,
           "address": 1
         }
       },
@@ -8145,7 +8880,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T16:22:08.000Z",
         "precision": {
           "city": 1
@@ -8211,7 +8946,7 @@
         "total": 8,
         "geocoded": 8,
         "last7": 0,
-        "last30": 3,
+        "last30": 2,
         "newest": "2026-11-24T14:25:51.000Z",
         "precision": {
           "city": 4,
@@ -8231,13 +8966,13 @@
     "TX-Nueces": {
       "slug": "TX-Nueces",
       "news": {
-        "total": 1,
-        "geocoded": 1,
+        "total": 2,
+        "geocoded": 2,
         "last7": 0,
-        "last30": 0,
-        "newest": "2026-11-02T15:12:14.000Z",
+        "last30": 1,
+        "newest": "2026-12-04T15:09:30.000Z",
         "precision": {
-          "address": 1
+          "address": 2
         }
       },
       "outline": {
@@ -8315,13 +9050,13 @@
     "TX-San-Patricio": {
       "slug": "TX-San-Patricio",
       "news": {
-        "total": 3,
-        "geocoded": 3,
+        "total": 4,
+        "geocoded": 4,
         "last7": 0,
-        "last30": 2,
-        "newest": "2026-11-20T22:29:52.000Z",
+        "last30": 3,
+        "newest": "2026-12-04T15:09:30.000Z",
         "precision": {
-          "city": 2,
+          "city": 3,
           "address": 1
         }
       },
@@ -8341,7 +9076,7 @@
         "total": 21,
         "geocoded": 21,
         "last7": 0,
-        "last30": 4,
+        "last30": 3,
         "newest": "2026-11-22T21:00:00.000Z",
         "precision": {
           "address": 16,
@@ -8364,7 +9099,7 @@
         "total": 11,
         "geocoded": 11,
         "last7": 0,
-        "last30": 2,
+        "last30": 0,
         "newest": "2026-11-12T19:47:32.000Z",
         "precision": {
           "city": 6,
@@ -8431,7 +9166,7 @@
         "total": 6,
         "geocoded": 6,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:50:56.000Z",
         "precision": {
           "city": 3,
@@ -8468,6 +9203,28 @@
         }
       }
     },
+    "TX-Wood": {
+      "slug": "TX-Wood",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T15:20:02.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 2528,
+        "bbox": {
+          "w": 180,
+          "e": -180,
+          "s": 90,
+          "n": -90
+        }
+      }
+    },
     "VA-Alexandria-City": {
       "slug": "VA-Alexandria-City",
       "news": {
@@ -8494,13 +9251,13 @@
     "VA-Arlington": {
       "slug": "VA-Arlington",
       "news": {
-        "total": 4,
-        "geocoded": 4,
+        "total": 5,
+        "geocoded": 5,
         "last7": 0,
         "last30": 2,
-        "newest": "2026-11-23T19:33:36.000Z",
+        "newest": "2026-12-04T13:30:46.000Z",
         "precision": {
-          "address": 3,
+          "address": 4,
           "city": 1
         }
       },
@@ -8582,7 +9339,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T17:43:24.000Z",
         "precision": {
           "city": 1
@@ -8601,13 +9358,13 @@
     "VA-Fairfax": {
       "slug": "VA-Fairfax",
       "news": {
-        "total": 6,
-        "geocoded": 6,
+        "total": 8,
+        "geocoded": 8,
         "last7": 0,
-        "last30": 1,
-        "newest": "2026-11-19T19:45:51.000Z",
+        "last30": 3,
+        "newest": "2026-12-04T04:55:36.000Z",
         "precision": {
-          "address": 6
+          "address": 8
         }
       },
       "outline": {
@@ -8671,7 +9428,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-25T15:19:05.000Z",
         "precision": {
           "address": 2
@@ -8756,13 +9513,13 @@
     "VA-Henrico": {
       "slug": "VA-Henrico",
       "news": {
-        "total": 6,
-        "geocoded": 6,
+        "total": 7,
+        "geocoded": 7,
         "last7": 0,
-        "last30": 5,
-        "newest": "2026-11-30T07:01:08.000Z",
+        "last30": 6,
+        "newest": "2026-12-04T07:05:27.000Z",
         "precision": {
-          "address": 6
+          "address": 7
         }
       },
       "outline": {
@@ -8845,7 +9602,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -9034,13 +9791,13 @@
     "VA-Richmond-City": {
       "slug": "VA-Richmond-City",
       "news": {
-        "total": 13,
-        "geocoded": 13,
+        "total": 15,
+        "geocoded": 15,
         "last7": 0,
-        "last30": 7,
-        "newest": "2026-11-30T07:01:08.000Z",
+        "last30": 9,
+        "newest": "2026-12-07T07:04:27.000Z",
         "precision": {
-          "address": 11,
+          "address": 13,
           "city": 2
         }
       },
@@ -9082,7 +9839,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-19T17:30:35.000Z",
         "precision": {
           "address": 2
@@ -9104,7 +9861,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T18:26:52.000Z",
         "precision": {
           "address": 1
@@ -9188,7 +9945,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-25T15:19:05.000Z",
         "precision": {
           "address": 2
@@ -9207,12 +9964,13 @@
     "VT-Orange": {
       "slug": "VT-Orange",
       "news": {
-        "total": 1,
-        "geocoded": 1,
+        "total": 2,
+        "geocoded": 2,
         "last7": 0,
         "last30": 1,
-        "newest": "2026-11-12T21:10:07.000Z",
+        "newest": "2026-12-04T14:55:26.000Z",
         "precision": {
+          "city": 1,
           "address": 1
         }
       },
@@ -9226,13 +9984,35 @@
         }
       }
     },
+    "VT-Washington": {
+      "slug": "VT-Washington",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T22:40:31.000Z",
+        "precision": {
+          "address": 1
+        }
+      },
+      "outline": {
+        "points": 314,
+        "bbox": {
+          "w": 44.01281,
+          "e": 44.5061,
+          "s": -72.9522,
+          "n": -72.21708
+        }
+      }
+    },
     "WA-Franklin": {
       "slug": "WA-Franklin",
       "news": {
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-25T15:19:05.000Z",
         "precision": {
           "address": 2
@@ -9248,13 +10028,35 @@
         }
       }
     },
+    "WA-Pacific": {
+      "slug": "WA-Pacific",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-03T22:10:44.000Z",
+        "precision": {
+          "city": 1
+        }
+      },
+      "outline": {
+        "points": 388,
+        "bbox": {
+          "w": 180,
+          "e": -180,
+          "s": 90,
+          "n": -90
+        }
+      }
+    },
     "WI-Calumet": {
       "slug": "WI-Calumet",
       "news": {
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:01:06.000Z",
         "precision": {
           "address": 1
@@ -9276,7 +10078,7 @@
         "total": 2,
         "geocoded": 2,
         "last7": 0,
-        "last30": 2,
+        "last30": 1,
         "newest": "2026-11-24T16:09:03.000Z",
         "precision": {
           "address": 2
@@ -9342,7 +10144,7 @@
         "total": 3,
         "geocoded": 3,
         "last7": 0,
-        "last30": 3,
+        "last30": 1,
         "newest": "2026-11-25T15:19:05.000Z",
         "precision": {
           "address": 2,
@@ -9381,13 +10183,35 @@
         }
       }
     },
+    "WI-Washington": {
+      "slug": "WI-Washington",
+      "news": {
+        "total": 1,
+        "geocoded": 1,
+        "last7": 0,
+        "last30": 1,
+        "newest": "2026-12-04T22:40:31.000Z",
+        "precision": {
+          "address": 1
+        }
+      },
+      "outline": {
+        "points": 189,
+        "bbox": {
+          "w": 43.19187,
+          "e": 43.54353,
+          "s": -88.41927,
+          "n": -88.03998
+        }
+      }
+    },
     "WV-Boone": {
       "slug": "WV-Boone",
       "news": {
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T13:57:11.000Z",
         "precision": {
           "city": 1
@@ -9409,7 +10233,7 @@
         "total": 1,
         "geocoded": 1,
         "last7": 0,
-        "last30": 1,
+        "last30": 0,
         "newest": "2026-11-13T14:01:06.000Z",
         "precision": {
           "address": 1
@@ -9560,77 +10384,67 @@
   },
   "bestForNews": [
     {
-      "slug": "FL-Dade",
-      "last30": 25,
-      "last7": 0
-    },
-    {
-      "slug": "PA-Philadelphia",
-      "last30": 21,
-      "last7": 0
-    },
-    {
       "slug": "GA-Fulton",
-      "last30": 19,
+      "last30": 23,
       "last7": 0
     },
     {
-      "slug": "FL-Sarasota",
-      "last30": 18,
+      "slug": "FL-Dade",
+      "last30": 22,
       "last7": 0
     },
     {
       "slug": "TX-Harris",
-      "last30": 16,
+      "last30": 20,
+      "last7": 0
+    },
+    {
+      "slug": "FL-Sarasota",
+      "last30": 19,
       "last7": 0
     },
     {
       "slug": "CA-Los-Angeles",
-      "last30": 15,
+      "last30": 16,
       "last7": 0
     },
     {
-      "slug": "TX-Dallas",
-      "last30": 12,
-      "last7": 0
-    },
-    {
-      "slug": "FL-Collier",
-      "last30": 11,
-      "last7": 0
-    },
-    {
-      "slug": "FL-Hillsborough",
-      "last30": 11,
+      "slug": "PA-Philadelphia",
+      "last30": 16,
       "last7": 0
     },
     {
       "slug": "FL-Lee",
-      "last30": 11,
+      "last30": 15,
       "last7": 0
     },
     {
-      "slug": "FL-Duval",
-      "last30": 9,
-      "last7": 0
-    },
-    {
-      "slug": "TX-Collin",
-      "last30": 9,
+      "slug": "FL-Collier",
+      "last30": 10,
       "last7": 0
     },
     {
       "slug": "CA-San-Francisco",
+      "last30": 9,
+      "last7": 0
+    },
+    {
+      "slug": "TX-Dallas",
+      "last30": 9,
+      "last7": 0
+    },
+    {
+      "slug": "VA-Richmond-City",
+      "last30": 9,
+      "last7": 0
+    },
+    {
+      "slug": "FL-Hillsborough",
       "last30": 8,
       "last7": 0
     },
     {
-      "slug": "FL-Broward",
-      "last30": 8,
-      "last7": 0
-    },
-    {
-      "slug": "NY-New-York",
+      "slug": "FL-Manatee",
       "last30": 8,
       "last7": 0
     },
@@ -9640,33 +10454,23 @@
       "last7": 0
     },
     {
-      "slug": "FL-Manatee",
+      "slug": "FL-Duval",
       "last30": 7,
       "last7": 0
     },
     {
-      "slug": "ME-York",
+      "slug": "FL-Palm-Beach",
       "last30": 7,
       "last7": 0
     },
     {
-      "slug": "NC-Cumberland",
+      "slug": "PA-Washington",
       "last30": 7,
       "last7": 0
     },
     {
-      "slug": "PA-York",
+      "slug": "TX-Collin",
       "last30": 7,
-      "last7": 0
-    },
-    {
-      "slug": "VA-Richmond-City",
-      "last30": 7,
-      "last7": 0
-    },
-    {
-      "slug": "AL-Jefferson",
-      "last30": 6,
       "last7": 0
     },
     {
@@ -9675,17 +10479,42 @@
       "last7": 0
     },
     {
-      "slug": "IL-Will",
+      "slug": "ME-York",
       "last30": 6,
       "last7": 0
     },
     {
-      "slug": "PA-Venango",
+      "slug": "NC-Cumberland",
       "last30": 6,
       "last7": 0
     },
     {
-      "slug": "FL-Palm-Beach",
+      "slug": "NY-New-York",
+      "last30": 6,
+      "last7": 0
+    },
+    {
+      "slug": "PA-York",
+      "last30": 6,
+      "last7": 0
+    },
+    {
+      "slug": "VA-Henrico",
+      "last30": 6,
+      "last7": 0
+    },
+    {
+      "slug": "AL-Jefferson",
+      "last30": 5,
+      "last7": 0
+    },
+    {
+      "slug": "FL-Broward",
+      "last30": 5,
+      "last7": 0
+    },
+    {
+      "slug": "FL-Marion",
       "last30": 5,
       "last7": 0
     },
@@ -9695,17 +10524,17 @@
       "last7": 0
     },
     {
+      "slug": "GA-Clayton",
+      "last30": 5,
+      "last7": 0
+    },
+    {
       "slug": "GA-Henry",
       "last30": 5,
       "last7": 0
     },
     {
-      "slug": "IA-Dallas",
-      "last30": 5,
-      "last7": 0
-    },
-    {
-      "slug": "VA-Henrico",
+      "slug": "IL-Will",
       "last30": 5,
       "last7": 0
     },
@@ -9715,17 +10544,7 @@
       "last7": 0
     },
     {
-      "slug": "CA-Orange",
-      "last30": 4,
-      "last7": 0
-    },
-    {
-      "slug": "FL-Marion",
-      "last30": 4,
-      "last7": 0
-    },
-    {
-      "slug": "IA-Story",
+      "slug": "IA-Dallas",
       "last30": 4,
       "last7": 0
     },
@@ -9735,38 +10554,13 @@
       "last7": 0
     },
     {
-      "slug": "OH-Franklin",
-      "last30": 4,
-      "last7": 0
-    },
-    {
-      "slug": "OR-Polk",
+      "slug": "ME-Cumberland",
       "last30": 4,
       "last7": 0
     },
     {
       "slug": "PA-Clearfield",
       "last30": 4,
-      "last7": 0
-    },
-    {
-      "slug": "TX-Tarrant",
-      "last30": 4,
-      "last7": 0
-    },
-    {
-      "slug": "AR-Dallas",
-      "last30": 3,
-      "last7": 0
-    },
-    {
-      "slug": "AZ-Pima",
-      "last30": 3,
-      "last7": 0
-    },
-    {
-      "slug": "CO-Saguache",
-      "last30": 3,
       "last7": 0
     },
     {
@@ -9785,42 +10579,17 @@
       "last7": 0
     },
     {
-      "slug": "GA-Clayton",
-      "last30": 3,
-      "last7": 0
-    },
-    {
-      "slug": "ME-Cumberland",
-      "last30": 3,
-      "last7": 0
-    },
-    {
-      "slug": "MO-Dallas",
-      "last30": 3,
-      "last7": 0
-    },
-    {
-      "slug": "MO-Franklin",
-      "last30": 3,
-      "last7": 0
-    },
-    {
-      "slug": "NC-Cabarrus",
-      "last30": 3,
-      "last7": 0
-    },
-    {
-      "slug": "NC-Lee",
-      "last30": 3,
-      "last7": 0
-    },
-    {
-      "slug": "NE-Knox",
+      "slug": "OH-Franklin",
       "last30": 3,
       "last7": 0
     },
     {
       "slug": "OR-Multnomah",
+      "last30": 3,
+      "last7": 0
+    },
+    {
+      "slug": "OR-Polk",
       "last30": 3,
       "last7": 0
     },
@@ -9835,7 +10604,7 @@
       "last7": 0
     },
     {
-      "slug": "PA-Washington",
+      "slug": "PA-Venango",
       "last30": 3,
       "last7": 0
     },
@@ -9845,32 +10614,42 @@
       "last7": 0
     },
     {
-      "slug": "SC-York",
+      "slug": "TN-Sumner",
       "last30": 3,
       "last7": 0
     },
     {
-      "slug": "TX-Hays",
+      "slug": "TX-San-Patricio",
       "last30": 3,
       "last7": 0
     },
     {
-      "slug": "TX-Montgomery",
+      "slug": "TX-Tarrant",
       "last30": 3,
       "last7": 0
     },
     {
-      "slug": "WI-Milwaukee",
+      "slug": "VA-Fairfax",
       "last30": 3,
       "last7": 0
     },
     {
-      "slug": "AL-Sumter",
+      "slug": "AR-Dallas",
       "last30": 2,
       "last7": 0
     },
     {
-      "slug": "CA-Fresno",
+      "slug": "AZ-Pima",
+      "last30": 2,
+      "last7": 0
+    },
+    {
+      "slug": "CA-Contra-Costa",
+      "last30": 2,
+      "last7": 0
+    },
+    {
+      "slug": "CA-Orange",
       "last30": 2,
       "last7": 0
     },
@@ -9880,12 +10659,27 @@
       "last7": 0
     },
     {
+      "slug": "CA-Santa-Clara",
+      "last30": 2,
+      "last7": 0
+    },
+    {
       "slug": "CO-Park",
       "last30": 2,
       "last7": 0
     },
     {
-      "slug": "IL-Franklin",
+      "slug": "FL-St.-Johns",
+      "last30": 2,
+      "last7": 0
+    },
+    {
+      "slug": "FL-St.-Lucie",
+      "last30": 2,
+      "last7": 0
+    },
+    {
+      "slug": "IA-Story",
       "last30": 2,
       "last7": 0
     },
@@ -9895,22 +10689,12 @@
       "last7": 0
     },
     {
-      "slug": "KS-Franklin",
-      "last30": 2,
-      "last7": 0
-    },
-    {
       "slug": "LA-East-Baton-Rouge-Parish",
       "last30": 2,
       "last7": 0
     },
     {
-      "slug": "MA-Franklin",
-      "last30": 2,
-      "last7": 0
-    },
-    {
-      "slug": "ME-Franklin",
+      "slug": "MA-Suffolk",
       "last30": 2,
       "last7": 0
     },
@@ -9920,12 +10704,37 @@
       "last7": 0
     },
     {
-      "slug": "MS-Winston",
+      "slug": "MO-Dallas",
       "last30": 2,
       "last7": 0
     },
     {
-      "slug": "NC-Forsyth",
+      "slug": "MO-Franklin",
+      "last30": 2,
+      "last7": 0
+    },
+    {
+      "slug": "MO-Jackson",
+      "last30": 2,
+      "last7": 0
+    },
+    {
+      "slug": "NC-Cabarrus",
+      "last30": 2,
+      "last7": 0
+    },
+    {
+      "slug": "NC-Davidson",
+      "last30": 2,
+      "last7": 0
+    },
+    {
+      "slug": "NC-Durham",
+      "last30": 2,
+      "last7": 0
+    },
+    {
+      "slug": "NC-Lee",
       "last30": 2,
       "last7": 0
     },
@@ -9935,32 +10744,7 @@
       "last7": 0
     },
     {
-      "slug": "NH-Merrimack",
-      "last30": 2,
-      "last7": 0
-    },
-    {
-      "slug": "NY-Albany",
-      "last30": 2,
-      "last7": 0
-    },
-    {
-      "slug": "NY-Franklin",
-      "last30": 2,
-      "last7": 0
-    },
-    {
-      "slug": "NY-Wayne",
-      "last30": 2,
-      "last7": 0
-    },
-    {
-      "slug": "OH-Miami",
-      "last30": 2,
-      "last7": 0
-    },
-    {
-      "slug": "OH-Richland",
+      "slug": "NJ-Union",
       "last30": 2,
       "last7": 0
     },
@@ -9970,12 +10754,17 @@
       "last7": 0
     },
     {
-      "slug": "PA-Cumberland",
+      "slug": "PA-Beaver",
       "last30": 2,
       "last7": 0
     },
     {
-      "slug": "PA-Northampton",
+      "slug": "PA-Erie",
+      "last30": 2,
+      "last7": 0
+    },
+    {
+      "slug": "PA-Somerset",
       "last30": 2,
       "last7": 0
     },
@@ -9985,17 +10774,17 @@
       "last7": 0
     },
     {
-      "slug": "TN-Davidson",
+      "slug": "SC-York",
       "last30": 2,
       "last7": 0
     },
     {
-      "slug": "TN-Sumner",
+      "slug": "TX-Brazos",
       "last30": 2,
       "last7": 0
     },
     {
-      "slug": "TX-Bexar",
+      "slug": "TX-Denton",
       "last30": 2,
       "last7": 0
     },
@@ -10005,12 +10794,7 @@
       "last7": 0
     },
     {
-      "slug": "TX-San-Patricio",
-      "last30": 2,
-      "last7": 0
-    },
-    {
-      "slug": "TX-Travis",
+      "slug": "TX-Montgomery",
       "last30": 2,
       "last7": 0
     },
@@ -10020,42 +10804,17 @@
       "last7": 0
     },
     {
-      "slug": "VA-Franklin-City",
-      "last30": 2,
-      "last7": 0
-    },
-    {
-      "slug": "VA-Rockingham",
-      "last30": 2,
-      "last7": 0
-    },
-    {
-      "slug": "VT-Franklin",
-      "last30": 2,
-      "last7": 0
-    },
-    {
-      "slug": "WA-Franklin",
-      "last30": 2,
-      "last7": 0
-    },
-    {
-      "slug": "WI-Dane",
-      "last30": 2,
-      "last7": 0
-    },
-    {
       "slug": "WI-Price",
       "last30": 2,
       "last7": 0
     },
     {
-      "slug": "AL-Chambers",
+      "slug": "AL-Clay",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "AL-Clay",
+      "slug": "AL-Colbert",
       "last30": 1,
       "last7": 0
     },
@@ -10070,22 +10829,27 @@
       "last7": 0
     },
     {
-      "slug": "AL-Limestone",
+      "slug": "AL-Mobile",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "AR-Fulton",
+      "slug": "AL-Montgomery",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "AR-Madison",
+      "slug": "AL-Sumter",
       "last30": 1,
       "last7": 0
     },
     {
       "slug": "AR-Prairie",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "AR-Washington",
       "last30": 1,
       "last7": 0
     },
@@ -10100,12 +10864,7 @@
       "last7": 0
     },
     {
-      "slug": "CA-Contra-Costa",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "CA-El-Dorado",
+      "slug": "CA-Fresno",
       "last30": 1,
       "last7": 0
     },
@@ -10120,22 +10879,7 @@
       "last7": 0
     },
     {
-      "slug": "CA-Riverside",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "CA-San-Bernardino",
-      "last30": 1,
-      "last7": 0
-    },
-    {
       "slug": "CA-San-Mateo",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "CA-Santa-Clara",
       "last30": 1,
       "last7": 0
     },
@@ -10145,17 +10889,12 @@
       "last7": 0
     },
     {
-      "slug": "CA-Yolo",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "CO-Boulder",
-      "last30": 1,
-      "last7": 0
-    },
-    {
       "slug": "CO-Denver",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "CO-Saguache",
       "last30": 1,
       "last7": 0
     },
@@ -10165,22 +10904,27 @@
       "last7": 0
     },
     {
+      "slug": "CT-Northeastern-Connecticut-Planning-Region",
+      "last30": 1,
+      "last7": 0
+    },
+    {
       "slug": "CT-Western-Connecticut-Planning-Region",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "FL-Escambia",
+      "slug": "DC-District-of-Columbia",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "FL-Madison",
+      "slug": "FL-Gulf",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "FL-Orange",
+      "slug": "FL-Pasco",
       "last30": 1,
       "last7": 0
     },
@@ -10190,42 +10934,22 @@
       "last7": 0
     },
     {
-      "slug": "FL-St.-Johns",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "FL-Volusia",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "GA-Barrow",
-      "last30": 1,
-      "last7": 0
-    },
-    {
       "slug": "GA-DeKalb",
       "last30": 1,
       "last7": 0
     },
     {
+      "slug": "GA-Glynn",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "GA-Richmond",
+      "last30": 1,
+      "last7": 0
+    },
+    {
       "slug": "IA-Bremer",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "IA-Franklin",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "IA-Harrison",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "IA-Madison",
       "last30": 1,
       "last7": 0
     },
@@ -10240,42 +10964,12 @@
       "last7": 0
     },
     {
-      "slug": "ID-Madison",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "ID-Power",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "IL-Clay",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "IL-Iroquois",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "IL-Kendall",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "IL-Livingston",
+      "slug": "IL-Franklin",
       "last30": 1,
       "last7": 0
     },
     {
       "slug": "IL-Logan",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "IL-Madison",
       "last30": 1,
       "last7": 0
     },
@@ -10300,6 +10994,11 @@
       "last7": 0
     },
     {
+      "slug": "IN-Daviess",
+      "last30": 1,
+      "last7": 0
+    },
+    {
       "slug": "IN-Floyd",
       "last30": 1,
       "last7": 0
@@ -10315,22 +11014,7 @@
       "last7": 0
     },
     {
-      "slug": "IN-Harrison",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "IN-Jefferson",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "IN-Johnson",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "IN-Madison",
+      "slug": "IN-Hendricks",
       "last30": 1,
       "last7": 0
     },
@@ -10340,12 +11024,12 @@
       "last7": 0
     },
     {
-      "slug": "IN-Ohio",
+      "slug": "IN-Miami",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "IN-Washington",
+      "slug": "IN-Ohio",
       "last30": 1,
       "last7": 0
     },
@@ -10360,12 +11044,27 @@
       "last7": 0
     },
     {
-      "slug": "KS-Greenwood",
+      "slug": "KS-Franklin",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "KS-Johnson",
       "last30": 1,
       "last7": 0
     },
     {
       "slug": "KS-Lincoln",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "KS-Miami",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "KS-Washington",
       "last30": 1,
       "last7": 0
     },
@@ -10385,16 +11084,6 @@
       "last7": 0
     },
     {
-      "slug": "KY-Jefferson",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "KY-Madison",
-      "last30": 1,
-      "last7": 0
-    },
-    {
       "slug": "KY-Ohio",
       "last30": 1,
       "last7": 0
@@ -10410,42 +11099,42 @@
       "last7": 0
     },
     {
-      "slug": "LA-St.-John-the-Baptist-Parish",
+      "slug": "KY-Woodford",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "LA-St.-Mary-Parish",
+      "slug": "MA-Franklin",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "LA-Webster-Parish",
+      "slug": "MD-Caroline",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "MA-Essex",
+      "slug": "MD-Frederick",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "MD-Garrett",
+      "slug": "MD-Washington",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "MD-St.-Mary's",
+      "slug": "ME-Franklin",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "MI-Clare",
+      "slug": "ME-Kennebec",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "MI-Oakland",
+      "slug": "ME-Penobscot",
       "last30": 1,
       "last7": 0
     },
@@ -10456,11 +11145,6 @@
     },
     {
       "slug": "MI-Wayne",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "MN-Lac-qui-Parle",
       "last30": 1,
       "last7": 0
     },
@@ -10480,7 +11164,12 @@
       "last7": 0
     },
     {
-      "slug": "MO-Dunklin",
+      "slug": "MO-Chariton",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "MO-Clay",
       "last30": 1,
       "last7": 0
     },
@@ -10495,7 +11184,7 @@
       "last7": 0
     },
     {
-      "slug": "MO-Madison",
+      "slug": "MO-Platte",
       "last30": 1,
       "last7": 0
     },
@@ -10510,22 +11199,7 @@
       "last7": 0
     },
     {
-      "slug": "MS-Harrison",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "MS-Lauderdale",
-      "last30": 1,
-      "last7": 0
-    },
-    {
       "slug": "MS-Lowndes",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "MS-Madison",
       "last30": 1,
       "last7": 0
     },
@@ -10535,47 +11209,17 @@
       "last7": 0
     },
     {
-      "slug": "MT-Gallatin",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "MT-Madison",
-      "last30": 1,
-      "last7": 0
-    },
-    {
       "slug": "MT-Park",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "NC-Alexander",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "NC-Buncombe",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "NC-Davidson",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "NC-Durham",
+      "slug": "NC-Johnston",
       "last30": 1,
       "last7": 0
     },
     {
       "slug": "NC-Lincoln",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "NC-Macon",
       "last30": 1,
       "last7": 0
     },
@@ -10590,42 +11234,7 @@
       "last7": 0
     },
     {
-      "slug": "NC-Orange",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "NC-Rockingham",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "NC-Union",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "NC-Wake",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "ND-Barnes",
-      "last30": 1,
-      "last7": 0
-    },
-    {
       "slug": "ND-Burleigh",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "ND-Golden-Valley",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "ND-Oliver",
       "last30": 1,
       "last7": 0
     },
@@ -10635,32 +11244,17 @@
       "last7": 0
     },
     {
-      "slug": "NE-Cass",
-      "last30": 1,
-      "last7": 0
-    },
-    {
       "slug": "NE-Dawson",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "NE-Douglas",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "NE-Franklin",
+      "slug": "NE-Knox",
       "last30": 1,
       "last7": 0
     },
     {
       "slug": "NE-Lincoln",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "NE-Madison",
       "last30": 1,
       "last7": 0
     },
@@ -10675,7 +11269,7 @@
       "last7": 0
     },
     {
-      "slug": "NH-Rockingham",
+      "slug": "NH-Merrimack",
       "last30": 1,
       "last7": 0
     },
@@ -10695,12 +11289,7 @@
       "last7": 0
     },
     {
-      "slug": "NJ-Salem",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "NJ-Union",
+      "slug": "NJ-Warren",
       "last30": 1,
       "last7": 0
     },
@@ -10715,6 +11304,16 @@
       "last7": 0
     },
     {
+      "slug": "NY-Albany",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "NY-Broome",
+      "last30": 1,
+      "last7": 0
+    },
+    {
       "slug": "NY-Columbia",
       "last30": 1,
       "last7": 0
@@ -10725,12 +11324,12 @@
       "last7": 0
     },
     {
-      "slug": "NY-Greene",
+      "slug": "NY-Franklin",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "NY-Madison",
+      "slug": "NY-Kings",
       "last30": 1,
       "last7": 0
     },
@@ -10740,27 +11339,12 @@
       "last7": 0
     },
     {
-      "slug": "NY-Ontario",
+      "slug": "NY-Nassau",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "NY-Orange",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "NY-Queens",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "OH-Columbiana",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "OH-Hamilton",
+      "slug": "NY-Wayne",
       "last30": 1,
       "last7": 0
     },
@@ -10770,7 +11354,17 @@
       "last7": 0
     },
     {
-      "slug": "OH-Madison",
+      "slug": "OH-Medina",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "OH-Miami",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "OH-Richland",
       "last30": 1,
       "last7": 0
     },
@@ -10780,7 +11374,17 @@
       "last7": 0
     },
     {
+      "slug": "OH-Washington",
+      "last30": 1,
+      "last7": 0
+    },
+    {
       "slug": "OK-Oklahoma",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "OK-Ottawa",
       "last30": 1,
       "last7": 0
     },
@@ -10790,22 +11394,7 @@
       "last7": 0
     },
     {
-      "slug": "OR-Clatsop",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "OR-Douglas",
-      "last30": 1,
-      "last7": 0
-    },
-    {
       "slug": "OR-Lake",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "OR-Marion",
       "last30": 1,
       "last7": 0
     },
@@ -10815,7 +11404,12 @@
       "last7": 0
     },
     {
-      "slug": "PA-Beaver",
+      "slug": "OR-Washington",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "PA-Berks",
       "last30": 1,
       "last7": 0
     },
@@ -10825,17 +11419,7 @@
       "last7": 0
     },
     {
-      "slug": "PA-Erie",
-      "last30": 1,
-      "last7": 0
-    },
-    {
       "slug": "PA-Indiana",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "PA-Lancaster",
       "last30": 1,
       "last7": 0
     },
@@ -10855,7 +11439,12 @@
       "last7": 0
     },
     {
-      "slug": "PA-Somerset",
+      "slug": "PA-Northampton",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "RI-Washington",
       "last30": 1,
       "last7": 0
     },
@@ -10866,11 +11455,6 @@
     },
     {
       "slug": "SC-Horry",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "SC-Oconee",
       "last30": 1,
       "last7": 0
     },
@@ -10890,22 +11474,12 @@
       "last7": 0
     },
     {
-      "slug": "SD-Lake",
-      "last30": 1,
-      "last7": 0
-    },
-    {
       "slug": "SD-Union",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "TN-Blount",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "TN-Fayette",
+      "slug": "TN-Davidson",
       "last30": 1,
       "last7": 0
     },
@@ -10920,21 +11494,6 @@
       "last7": 0
     },
     {
-      "slug": "TN-Lauderdale",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "TN-Madison",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "TN-McMinn",
-      "last30": 1,
-      "last7": 0
-    },
-    {
       "slug": "TN-Shelby",
       "last30": 1,
       "last7": 0
@@ -10945,12 +11504,12 @@
       "last7": 0
     },
     {
-      "slug": "TX-Brazoria",
+      "slug": "TX-Bexar",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "TX-Brazos",
+      "slug": "TX-Brazoria",
       "last30": 1,
       "last7": 0
     },
@@ -10960,27 +11519,12 @@
       "last7": 0
     },
     {
-      "slug": "TX-Coryell",
+      "slug": "TX-Hays",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "TX-Ector",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "TX-El-Paso",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "TX-Hill",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "TX-Lampasas",
+      "slug": "TX-Kleberg",
       "last30": 1,
       "last7": 0
     },
@@ -10990,12 +11534,17 @@
       "last7": 0
     },
     {
+      "slug": "TX-Nueces",
+      "last30": 1,
+      "last7": 0
+    },
+    {
       "slug": "TX-Robertson",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "TX-Williamson",
+      "slug": "TX-Wood",
       "last30": 1,
       "last7": 0
     },
@@ -11005,12 +11554,7 @@
       "last7": 0
     },
     {
-      "slug": "VA-Danville-City",
-      "last30": 1,
-      "last7": 0
-    },
-    {
-      "slug": "VA-Fairfax",
+      "slug": "VA-Franklin-City",
       "last30": 1,
       "last7": 0
     },
@@ -11030,17 +11574,17 @@
       "last7": 0
     },
     {
-      "slug": "VA-Madison",
-      "last30": 1,
-      "last7": 0
-    },
-    {
       "slug": "VA-Roanoke-City",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "VA-Salem-City",
+      "slug": "VA-Rockingham",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "VT-Franklin",
       "last30": 1,
       "last7": 0
     },
@@ -11050,7 +11594,22 @@
       "last7": 0
     },
     {
-      "slug": "WI-Calumet",
+      "slug": "VT-Washington",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "WA-Franklin",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "WA-Pacific",
+      "last30": 1,
+      "last7": 0
+    },
+    {
+      "slug": "WI-Dane",
       "last30": 1,
       "last7": 0
     },
@@ -11065,12 +11624,12 @@
       "last7": 0
     },
     {
-      "slug": "WV-Boone",
+      "slug": "WI-Milwaukee",
       "last30": 1,
       "last7": 0
     },
     {
-      "slug": "WV-Harrison",
+      "slug": "WI-Washington",
       "last30": 1,
       "last7": 0
     },
@@ -11115,6 +11674,11 @@
       "last7": 0
     },
     {
+      "slug": "AL-Chambers",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "AL-Clarke",
       "last30": 0,
       "last7": 0
@@ -11140,6 +11704,11 @@
       "last7": 0
     },
     {
+      "slug": "AL-Limestone",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "AL-Madison",
       "last30": 0,
       "last7": 0
@@ -11155,16 +11724,6 @@
       "last7": 0
     },
     {
-      "slug": "AL-Mobile",
-      "last30": 0,
-      "last7": 0
-    },
-    {
-      "slug": "AL-Montgomery",
-      "last30": 0,
-      "last7": 0
-    },
-    {
       "slug": "AL-Morgan",
       "last30": 0,
       "last7": 0
@@ -11176,6 +11735,16 @@
     },
     {
       "slug": "AL-Tuscaloosa",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "AR-Fulton",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "AR-Madison",
       "last30": 0,
       "last7": 0
     },
@@ -11215,6 +11784,11 @@
       "last7": 0
     },
     {
+      "slug": "CA-El-Dorado",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "CA-Inyo",
       "last30": 0,
       "last7": 0
@@ -11226,6 +11800,16 @@
     },
     {
       "slug": "CA-Lake",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "CA-Riverside",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "CA-San-Bernardino",
       "last30": 0,
       "last7": 0
     },
@@ -11245,12 +11829,27 @@
       "last7": 0
     },
     {
+      "slug": "CA-Yolo",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "CO-Boulder",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "FL-Alachua",
       "last30": 0,
       "last7": 0
     },
     {
       "slug": "FL-Brevard",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "FL-Escambia",
       "last30": 0,
       "last7": 0
     },
@@ -11275,6 +11874,11 @@
       "last7": 0
     },
     {
+      "slug": "FL-Madison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "FL-Martin",
       "last30": 0,
       "last7": 0
@@ -11290,17 +11894,22 @@
       "last7": 0
     },
     {
+      "slug": "FL-Orange",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "FL-Osceola",
       "last30": 0,
       "last7": 0
     },
     {
-      "slug": "FL-Pasco",
+      "slug": "FL-Volusia",
       "last30": 0,
       "last7": 0
     },
     {
-      "slug": "FL-St.-Lucie",
+      "slug": "GA-Barrow",
       "last30": 0,
       "last7": 0
     },
@@ -11330,7 +11939,192 @@
       "last7": 0
     },
     {
+      "slug": "IA-Franklin",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "IA-Harrison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "IA-Madison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "ID-Madison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "ID-Power",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "IL-Clay",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "IL-Iroquois",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "IL-Kendall",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "IL-Livingston",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "IL-Madison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "IN-Harrison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "IN-Jefferson",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "IN-Johnson",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "IN-Madison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "IN-Washington",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "KS-Greenwood",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "KY-Jefferson",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "KY-Madison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "LA-St.-John-the-Baptist-Parish",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "LA-St.-Mary-Parish",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "LA-Webster-Parish",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "MA-Essex",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "MD-Garrett",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "MD-St.-Mary's",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "MI-Clare",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "MI-Oakland",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "MN-Lac-qui-Parle",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "MO-Dunklin",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "MO-Madison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "MS-Harrison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "MS-Lauderdale",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "MS-Madison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "MS-Winston",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "MT-Gallatin",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "MT-Madison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "NC-Alamance",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NC-Alexander",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NC-Buncombe",
       "last30": 0,
       "last7": 0
     },
@@ -11345,6 +12139,11 @@
       "last7": 0
     },
     {
+      "slug": "NC-Forsyth",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "NC-Gaston",
       "last30": 0,
       "last7": 0
@@ -11355,7 +12154,7 @@
       "last7": 0
     },
     {
-      "slug": "NC-Johnston",
+      "slug": "NC-Macon",
       "last30": 0,
       "last7": 0
     },
@@ -11375,6 +12174,11 @@
       "last7": 0
     },
     {
+      "slug": "NC-Orange",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "NC-Polk",
       "last30": 0,
       "last7": 0
@@ -11385,7 +12189,122 @@
       "last7": 0
     },
     {
+      "slug": "NC-Rockingham",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "NC-Stokes",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NC-Union",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NC-Wake",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "ND-Barnes",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "ND-Golden-Valley",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "ND-Oliver",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NE-Cass",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NE-Douglas",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NE-Franklin",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NE-Madison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NH-Rockingham",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NJ-Salem",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NY-Greene",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NY-Madison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NY-Ontario",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NY-Orange",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "NY-Queens",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "OH-Columbiana",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "OH-Hamilton",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "OH-Madison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "OR-Clatsop",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "OR-Douglas",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "OR-Marion",
       "last30": 0,
       "last7": 0
     },
@@ -11396,11 +12315,6 @@
     },
     {
       "slug": "PA-Allegheny",
-      "last30": 0,
-      "last7": 0
-    },
-    {
-      "slug": "PA-Berks",
       "last30": 0,
       "last7": 0
     },
@@ -11425,6 +12339,11 @@
       "last7": 0
     },
     {
+      "slug": "PA-Cumberland",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "PA-Dauphin",
       "last30": 0,
       "last7": 0
@@ -11441,6 +12360,11 @@
     },
     {
       "slug": "PA-Lackawanna",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "PA-Lancaster",
       "last30": 0,
       "last7": 0
     },
@@ -11500,12 +12424,47 @@
       "last7": 0
     },
     {
+      "slug": "SC-Oconee",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "SC-Orangeburg",
       "last30": 0,
       "last7": 0
     },
     {
       "slug": "SC-Saluda",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "SD-Lake",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "TN-Blount",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "TN-Fayette",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "TN-Lauderdale",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "TN-Madison",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "TN-McMinn",
       "last30": 0,
       "last7": 0
     },
@@ -11525,12 +12484,22 @@
       "last7": 0
     },
     {
-      "slug": "TX-Denton",
+      "slug": "TX-Coryell",
       "last30": 0,
       "last7": 0
     },
     {
       "slug": "TX-Duval",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "TX-Ector",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "TX-El-Paso",
       "last30": 0,
       "last7": 0
     },
@@ -11570,6 +12539,11 @@
       "last7": 0
     },
     {
+      "slug": "TX-Hill",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "TX-Hunt",
       "last30": 0,
       "last7": 0
@@ -11590,17 +12564,12 @@
       "last7": 0
     },
     {
-      "slug": "TX-Kleberg",
+      "slug": "TX-Lampasas",
       "last30": 0,
       "last7": 0
     },
     {
       "slug": "TX-Marion",
-      "last30": 0,
-      "last7": 0
-    },
-    {
-      "slug": "TX-Nueces",
       "last30": 0,
       "last7": 0
     },
@@ -11615,12 +12584,22 @@
       "last7": 0
     },
     {
+      "slug": "TX-Travis",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "TX-Walker",
       "last30": 0,
       "last7": 0
     },
     {
       "slug": "TX-Waller",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "TX-Williamson",
       "last30": 0,
       "last7": 0
     },
@@ -11641,6 +12620,11 @@
     },
     {
       "slug": "VA-Chesterfield",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "VA-Danville-City",
       "last30": 0,
       "last7": 0
     },
@@ -11666,6 +12650,11 @@
     },
     {
       "slug": "VA-Loudoun",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "VA-Madison",
       "last30": 0,
       "last7": 0
     },
@@ -11710,6 +12699,11 @@
       "last7": 0
     },
     {
+      "slug": "VA-Salem-City",
+      "last30": 0,
+      "last7": 0
+    },
+    {
       "slug": "VA-Virginia-Beach-City",
       "last30": 0,
       "last7": 0
@@ -11723,23 +12717,31 @@
       "slug": "VA-York",
       "last30": 0,
       "last7": 0
+    },
+    {
+      "slug": "WI-Calumet",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "WV-Boone",
+      "last30": 0,
+      "last7": 0
+    },
+    {
+      "slug": "WV-Harrison",
+      "last30": 0,
+      "last7": 0
     }
   ],
   "warnings": [
     "AZ-Cochise: outline only 104 pts — will read as a sketch at 1080x1920",
     "FL-Palm-Beach: outline only 66 pts — will read as a sketch at 1080x1920",
     "IA-Bremer: outline only 100 pts — will read as a sketch at 1080x1920",
-    "IL-Kendall: outline only 138 pts — will read as a sketch at 1080x1920",
     "MI-Ionia: outline only 143 pts — will read as a sketch at 1080x1920",
     "MI-Sanilac: outline only 134 pts — will read as a sketch at 1080x1920",
-    "MO-Madison: outline only 136 pts — will read as a sketch at 1080x1920",
-    "MS-Harrison: outline only 141 pts — will read as a sketch at 1080x1920",
-    "MS-Lauderdale: outline only 147 pts — will read as a sketch at 1080x1920",
-    "MS-Winston: outline only 118 pts — will read as a sketch at 1080x1920",
-    "NC-Rockingham: outline only 59 pts — will read as a sketch at 1080x1920",
-    "TX-Ector: outline only 73 pts — will read as a sketch at 1080x1920",
+    "OH-Medina: outline only 121 pts — will read as a sketch at 1080x1920",
     "TX-Tarrant: outline only 142 pts — will read as a sketch at 1080x1920",
-    "WI-Calumet: outline only 115 pts — will read as a sketch at 1080x1920",
     "WI-Milwaukee: outline only 137 pts — will read as a sketch at 1080x1920"
   ]
 }
